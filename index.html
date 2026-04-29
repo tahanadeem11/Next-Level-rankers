@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Next Level Rankers - Home</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <!-- Dynamic Header Injection Point -->
+    <div id="header-container"></div>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <video class="hero-video" autoplay loop muted playsinline>
+            <source src="assets/img/backvid.webm" type="video/webm">
+            Your browser does not support the video tag.
+        </video>
+        <!-- The user requested: "dont add any thing else there should be empty hero sectiob" -->
+    </section>
+
+    <!-- About & Features Section -->
+    <section class="about-features">
+        <div class="about-layout">
+            <!-- Top Content (Title & Description Box) -->
+            <div class="about-top-content">
+                <!-- Left Side: Typography -->
+                <div class="about-left-side reveal">
+                    <div class="slogan-group">
+                        <img src="assets/img/logo/NextLevelRankers_logo-.gif" alt="Logo" class="slogan-icon">
+                        <span class="slogan-txt">Your Growth, Our Mission</span>
+                    </div>
+                    
+                    <h2 class="main-title">
+                        <span>Welcome to Next Level</span>
+                        <span>Rankers Your Digital</span>
+                    </h2>
+
+                    <span class="growth-partner-text">Growth Partner</span>
+                    
+                    <div class="about-list">
+                        <div class="about-list-item">
+                            <i class="fas fa-chevron-right"></i>
+                            SEO Audit
+                        </div>
+                        <div class="about-list-item">
+                            <i class="fas fa-chevron-right"></i>
+                            Keyword Research
+                        </div>
+                        <div class="about-list-item">
+                            <i class="fas fa-chevron-right"></i>
+                            Content Marketing
+                        </div>
+                    </div>
+
+                    <a href="contact.html" class="about-cta-btn">
+                        Learn More
+                        <span class="btn-arrow"><i class="fas fa-arrow-right"></i></span>
+                    </a>
+                </div>
+
+                <!-- Right Side: Gradient Box & Description -->
+                <div class="about-right-side reveal">
+                    <div class="gradient-box-right">
+                        <p class="description-text">
+                            We are a team of expert digital strategists with years of expertise, 
+                            delivering exceptional results. Believe it, because you've seen it and 
+                            the real numbers prove it. We focus on data-driven strategies that 
+                            take your business to the next level.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom Content: Features Stack -->
+            <div class="features-stack-container">
+                <!-- Card 1 -->
+                <div class="premium-feature-card reveal">
+                    <div class="card-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3>Digital Marketing</h3>
+                    <p>Connecting businesses to customers through powerful, data-driven digital marketing campaigns.</p>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="premium-feature-card reveal">
+                    <div class="card-icon">
+                        <i class="fas fa-bullhorn"></i>
+                    </div>
+                    <h3>Social Marketing</h3>
+                    <p>Boosting visibility and engagement through creative and highly targeted social media marketing.</p>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="premium-feature-card reveal">
+                    <div class="card-icon">
+                        <i class="fas fa-chess-knight"></i>
+                    </div>
+                    <h3>Strategic Planning</h3>
+                    <p>Shaping visions into achievable goals through meticulous and strategic business planning.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Scroll Reveal Script -->
+    <script>
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+    </script>
+
+    <!-- Custom JS -->
+    <script src="assets/js/header.js"></script>
+</body>
+</html>
